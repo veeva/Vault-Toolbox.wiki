@@ -33,7 +33,7 @@ you created above.
 3. Click <b>Create function</b>
 4. In the <b>Runtime settings</b> section, set the <b>Handler</b> to ```com.veeva.vault.handlers.LambdaHandler::handleRequest```
 5. In the <b>Code source</b> section, click <b>Upload from .zip or .jar file</b>, then select the current JAR in the 
-backend folder of this repo (e.g. ```backend/vault-developer-toolbox-23.3.0.jar```)
+backend folder of this repo (e.g. ```backend/vault-toolbox-24.3.0.jar```)
 6. On the <b>Configuration</b> tab in the <b>General configuration</b> section, set the <b>Timeout</b> to 15 minutes.
 7. On the <b>Configuration</b> tab in the <b>Environment variables</b> section, set the following:
     * <b>Key</b>: ```LOG_LEVEL```, <b>Value</b>: ```INFO```
@@ -66,7 +66,7 @@ The frontend is a React application packaged inside a Chrome extension. To exten
 ***
 ### Backend Development
 
-To self-host the current backend without making any code changes, developers can simply upload [the public repository's JAR](https://github.com/veeva/Vault-Developer-Toolbox/blob/main/backend/vault-developer-toolbox-23.3.0.jar) as 
+To self-host the current backend without making any code changes, developers can simply upload [the public repository's JAR](https://github.com/veeva/Vault-Toolbox/blob/main/backend/vault-toolbox-24.3.0.jar) as 
 the code for the AWS Lambda function created in the Infrastructure section above (step #5 in "Create Lambda Function").
 
 To extend or modify the backend code, developers can:
@@ -74,5 +74,5 @@ To extend or modify the backend code, developers can:
 2. [Download](https://maven.apache.org/download.cgi) and [install](https://maven.apache.org/install.html) Maven, if not already installed
 3. Load the ```backend``` folder in your preferred code editor
 4. Modify the code as desired
-5. Run the ```maven package``` goal, which will compile the updates to the ```vault-developer-toolbox-{current_version}.jar``` file within the ```backend/target``` folder
+5. Run the ```maven package``` goal, which will compile the updates to the ```vault-toolbox-{current_version}.jar``` file within the ```backend/target``` folder
 6. In AWS, upload the new JAR as the source code for your Lambda function
